@@ -3,35 +3,254 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>My Portfolio</title>
+  <title>Siddartha BC | Portfolio</title>
+
   <style>
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
     body {
-      background: #101820;
-      color: white;
+      margin: 0;
       font-family: Arial, sans-serif;
-      text-align: center;
-      padding: 30px;
+      background: #0b1120;
+      color: #e5e7eb;
+      line-height: 1.6;
     }
-    h1 { color: #00bfff; }
-    .card {
-      background: #243447;
+
+    nav {
+      background: #111c30;
+      padding: 16px 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    nav strong {
+      color: #38bdf8;
+      font-size: 22px;
+    }
+
+    a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+
+    a:hover { text-decoration: underline; }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 75px 20px;
+      background: linear-gradient(135deg, #0f172a, #173c62);
+    }
+
+    .avatar {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      margin: auto;
+      background: linear-gradient(135deg, #0284c7, #7c3aed);
+      color: white;
+      font-size: 32px;
+      font-weight: bold;
+      border: 3px solid #7dd3fc;
+    }
+
+    h1 {
+      font-size: clamp(36px, 7vw, 65px);
+      margin: 18px 0 5px;
+      color: #7dd3fc;
+    }
+
+    .hero p {
+      font-size: 20px;
+      margin: 6px 0;
+    }
+
+    .button {
+      display: inline-block;
+      margin: 20px 5px 0;
+      padding: 12px 22px;
+      border-radius: 10px;
+      background: #0284c7;
+      color: white;
+      font-weight: bold;
+    }
+
+    main {
+      max-width: 1050px;
+      margin: auto;
       padding: 20px;
-      margin: 15px auto;
-      max-width: 400px;
+    }
+
+    section {
+      margin: 24px 0;
+      padding: 25px;
+      border: 1px solid #334155;
+      border-radius: 16px;
+      background: #111c30;
+    }
+
+    h2 {
+      color: #7dd3fc;
+      margin-top: 0;
+    }
+
+    .skill {
+      display: inline-block;
+      background: #1e3a5f;
+      color: #bae6fd;
+      padding: 8px 14px;
+      margin: 5px;
+      border-radius: 20px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border: 1px solid #334155;
       border-radius: 12px;
+    }
+
+    .card h3 {
+      color: #7dd3fc;
+      margin-top: 0;
+    }
+
+    footer {
+      padding: 25px;
+      text-align: center;
+      color: #94a3b8;
     }
   </style>
 </head>
+
 <body>
-  <h1>👋 Hi, I am SIDDARTHA B C</h1>
-  <p>Computer Science Student</p>
 
-  <h2>🚀 My Projects</h2>
-  <div class="card">Portfolio Website</div>
-  <div class="card">Calculator</div>
-  <div class="card">Study Website</div>
+  <nav>
+    <strong>SB Portfolio</strong>
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
 
-  <h2>🛠️ My Skills</h2>
-  <p>HTML • CSS • JavaScript</p>
+  <header class="hero">
+    <div class="avatar">SB</div>
+    <h1>SIDDARTHA BC</h1>
+    <p>Computer Science Engineering Student</p>
+    <p>Jain Institute of Technology</p>
+
+    <a class="button" href="#projects">Explore Projects</a>
+    <a class="button"
+       href="https://github.com/siddhusiddartha067-crypto">
+      GitHub Profile
+    </a>
+  </header>
+
+  <main>
+
+    <section id="about">
+      <h2>👋 About Me</h2>
+      <p>
+        Hi, I'm Siddartha BC, a Computer Science Engineering
+        student at Jain Institute of Technology.
+      </p>
+      <p>
+        I'm interested in software development, web development,
+        programming and emerging technologies. My goal is to
+        build useful applications, strengthen my technical
+        skills and grow as a software engineer.
+      </p>
+    </section>
+
+    <section id="education">
+      <h2>🎓 Education</h2>
+      <h3>Computer Science Engineering</h3>
+      <p>Jain Institute of Technology</p>
+    </section>
+
+    <section id="skills">
+      <h2>💻 Technical Skills</h2>
+      <span class="skill">HTML5</span>
+      <span class="skill">CSS3</span>
+      <span class="skill">JavaScript</span>
+      <span class="skill">Python</span>
+      <span class="skill">Java</span>
+      <span class="skill">C Programming</span>
+      <span class="skill">SQL</span>
+      <span class="skill">Git</span>
+      <span class="skill">GitHub</span>
+      <span class="skill">VS Code</span>
+    </section>
+
+    <section id="projects">
+      <h2>🚀 Project Ideas</h2>
+
+      <div class="grid">
+
+        <article class="card">
+          <h3>Personal Portfolio</h3>
+          <p>A website to showcase my education, skills and work.</p>
+          <span class="skill">HTML</span>
+          <span class="skill">CSS</span>
+        </article>
+
+        <article class="card">
+          <h3>Calculator</h3>
+          <p>A simple calculator for everyday arithmetic.</p>
+          <span class="skill">JavaScript</span>
+        </article>
+
+        <article class="card">
+          <h3>Study Planner</h3>
+          <p>A tool to organize subjects, notes and study tasks.</p>
+          <span class="skill">HTML</span>
+          <span class="skill">JavaScript</span>
+        </article>
+
+        <article class="card">
+          <h3>Expense Tracker</h3>
+          <p>An application to record and view daily expenses.</p>
+          <span class="skill">Python</span>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>📫 Contact</h2>
+      <p>Connect with me on GitHub.</p>
+      <a class="button"
+         href="https://github.com/siddhusiddartha067-crypto">
+        Visit GitHub
+      </a>
+    </section>
+
+  </main>
+
+  <footer>
+    © 2026 Siddartha BC · Portfolio
+  </footer>
+
 </body>
 </html>
